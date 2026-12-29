@@ -3,7 +3,7 @@ defmodule OpakeIndexerWeb.Plugs.CORS do
   Minimal CORS plug. Allowed origin is configured per-environment:
 
       config :opake_indexer, :cors_origin, "*"          # dev
-      config :opake_indexer, :cors_origin, "https://opake.app"  # prod
+      config :opake_indexer, :cors_origin, "https://opake.at"  # prod
 
   Handles OPTIONS preflight and sets headers on all responses.
   """

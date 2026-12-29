@@ -81,7 +81,7 @@ async fn par_sends_form_with_dpop_header() {
     let par = pushed_authorization_request(
         &mock,
         "https://auth.example/par",
-        "https://opake.app/client-metadata.json",
+        "https://opake.at/client-metadata.json",
         "http://127.0.0.1:9999/callback",
         &pkce,
         "atproto",
@@ -110,7 +110,7 @@ async fn par_sends_form_with_dpop_header() {
 fn authorization_url_encodes_params() {
     let url = build_authorization_url(
         "https://auth.example/authorize",
-        "https://opake.app/client-metadata.json",
+        "https://opake.at/client-metadata.json",
         "urn:ietf:params:oauth:request_uri:abc",
     );
     assert!(url.starts_with("https://auth.example/authorize?"));
@@ -258,7 +258,7 @@ async fn exchange_code_happy_path() {
     let token = exchange_code(
         &mock,
         "https://auth.example/token",
-        "https://opake.app/client-metadata.json",
+        "https://opake.at/client-metadata.json",
         "auth_code_xyz",
         "http://127.0.0.1:9999/callback",
         "pkce_verifier",

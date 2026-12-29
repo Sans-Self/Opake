@@ -1,6 +1,6 @@
 # CLAUDE.md — Opake
 
-**opake.app** — An encrypted personal cloud built on the AT Protocol.
+**opake.at** — An encrypted personal cloud built on the AT Protocol.
 
 ## What This Is
 
