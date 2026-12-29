@@ -29,7 +29,7 @@ profiles:
   production:
     name: Production
     data:
-      indexer: "https://indexer.opake.app"
+      indexer: "https://indexer.opake.at"
       account: '{{select([{"label": "sans-self.org", "value": "sans-self.org"}, {"label": "annoiiyed.bsky.social", "value": "annoiiyed.bsky.social"}], message="Account")}}'
       did: "{{response('resolve_handle') | json_parse() | jq('.did')}}"
       pds: "{{response('resolve_did') | json_parse() | jq('.service[] | select(.type == \"AtprotoPersonalDataServer\") | .serviceEndpoint')}}"

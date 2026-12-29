@@ -357,7 +357,7 @@ export function CabinetMockup() {
           <div className="flex flex-1 justify-center">
             <div className="bg-base-300 flex h-5.5 w-48 items-center gap-1.5 rounded-md border border-[rgba(112,83,40,0.13)] px-3">
               <LockIcon size={9} className="text-text-faint" />
-              <span className="text-text-faint text-label">opake.app/cabinet</span>
+              <span className="text-text-faint text-label">opake.at/cabinet</span>
             </div>
           </div>
         </div>

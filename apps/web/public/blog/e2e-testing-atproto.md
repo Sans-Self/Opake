@@ -8,7 +8,7 @@ You're looking at this stack. PDS. PLC directory. Authorisation server. AppView.
 
 ## fake-pds
 
-We made [Opake](https://opake.app); an encrypted personal cloud on atproto. Every operation involves at minimum three async round-trips through WASM, and the test environment either speaks OAuth 2.0 with DPoP proofs or _nothing works at all_.
+We made [Opake](https://opake.at); an encrypted personal cloud on atproto. Every operation involves at minimum three async round-trips through WASM, and the test environment either speaks OAuth 2.0 with DPoP proofs or _nothing works at all_.
 
 So we built [fake-pds](https://www.npmjs.com/package/fake-pds). An in-memory AT Protocol PDS. About 500 lines of TypeScript. No Docker. No Postgres. No YAML.
 

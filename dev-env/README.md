@@ -286,7 +286,7 @@ adding actors widens the parallelism budget there.
 
 - **CLI → local indexer:** `OPAKE_INDEXER_URL` (or `OPAKE_CLI_INDEXER_URL`) =
   `http://indexer:6100` inside the net. Without it the CLI targets production
-  `indexer.opake.app`.
+  `indexer.opake.at`.
 - **CLI / clients → local PLC:** `OPAKE_PLC_DIRECTORY=http://plc:2582` natively.
   In browser WASM `std::env::var` is inert, so the base URL threads through
   runtime config (`VITE_PLC_DIRECTORY_URL=https://plc.test`).
